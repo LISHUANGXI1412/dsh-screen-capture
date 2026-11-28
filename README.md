@@ -1,5 +1,7 @@
 # dsh-screen-capture
 
+> 如果这个插件帮到了你，欢迎给仓库点个 Star ⭐：https://github.com/LISHUANGXI1412/dsh-screen-capture
+
 两个能力，一个插件：
 
 1. **输入框截图按钮（给用户）**：点一下截屏，图片直接进当前草稿，可发可删，不用再开系统截图工具再粘贴。
